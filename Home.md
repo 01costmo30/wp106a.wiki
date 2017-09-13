@@ -11,4 +11,4 @@
         * Well ... quiet cool!!
 
 ##  Reference Resources:
-[cccnqu wiki] <https://github.com/cccnqu/wp106a/wiki>
+[cccnqu wiki] (https://github.com/cccnqu/wp106a/wiki)
