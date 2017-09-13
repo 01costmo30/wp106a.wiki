@@ -1,4 +1,3 @@
-Welcome to the wp106a wiki!
 # LEARNING NOTE
 
 ## 9/13
