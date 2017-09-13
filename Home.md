@@ -5,3 +5,8 @@ Welcome to the wp106a wiki!
 
 * WHAT IS electron.js ?
     * good question.
+* LEARN github
+    * The fork function.
+        * Although I actually don't quiet understand how it work.
+    * The markdown function.
+        * Well ... quiet cool!!
