@@ -3,5 +3,5 @@ Welcome to the wp106a wiki!
 
 ## 9/13
 
-*WHAT IS electron.js ?
-    *good question.
+* WHAT IS electron.js ?
+    * good question.
