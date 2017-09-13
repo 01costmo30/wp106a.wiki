@@ -1,1 +1,1 @@
-* [week 1] <week1.md>
+* [week 1] (week1.md)
